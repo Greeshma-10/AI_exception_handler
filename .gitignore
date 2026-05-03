@@ -15,7 +15,7 @@ venv/
 # Environment variables / secrets
 # -----------------------------
 .env
-config.py   # if it contains API keys
+config.py   
 
 
 # -----------------------------
