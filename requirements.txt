@@ -1,0 +1,6 @@
+# Lists Python dependencies required by the pipeline personality profiler.
+groq
+google-generativeai
+streamlit
+pandas
+apscheduler

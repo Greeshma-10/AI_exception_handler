@@ -1,0 +1,5 @@
+GROQ_API_KEY = "your groq API key here"
+DB_PATH = "database.db"
+DOCS_PATH = "docs"
+MAX_EVENTS_PER_PROFILE = 100
+STUCK_PIPELINE_THRESHOLD_MINUTES = 30
